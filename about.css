@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    padding:0;
+    background-image:url('./images/abouttt.jpg');
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    height:100vh;
+    width:100%;
+    background-position:center;   
+}
+
+.about{
+    color:green;
+    border-radius:10px;
+    margin:auto;
+    padding:30px;
+    height:200px;
+    width:700px;
+    text-align:center;
+    margin-top:50px;
+}
+h1{
+    font-size:50px;
+    margin-bottom:20px;
+    color:red;
+    text-decoration:underline;
+}
+p{
+    font-size:1.2em;   
+}
+.mission{
+    color:orangered;
+    border-radius:10px;
+    margin:auto;
+    height:100px;
+    width:800px;
+    text-align:center;
+    margin-top:10px;
+}
+.mission h2{
+    font-size:2em;
+    margin-bottom:20px;
+    color:crimson;
+text-decoration:underline;
+}
+.do{
+    margin:auto;
+    height:200px;
+    width:800px;
+    text-align:center;
+    margin-top:0px;
+}
+.do h1{
+    font-size:2em;
+    margin-bottom:20px;
+    color:crimson;
+text-decoration:underline;
+margin-top:10px;
+}
+.do p{
+    font-size:1.2em;
+    color:blue;
+}

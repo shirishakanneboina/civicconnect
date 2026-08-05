@@ -1,0 +1,134 @@
+*{
+    margin:0;
+ padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-image:url(./images/reportiss.jpg);
+    background-repeat:no-repeat;
+  background-size:cover;
+    background-position:center;
+    height:100vh;
+ display:flex;
+  justify-content:center;
+    align-items:center;
+  
+}
+
+.main{
+    width:620px;
+    height:630px;
+    padding:25px 35px;
+ background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+  border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+    text-align:center;
+    /* margin-left: 580px; */
+    
+}
+
+.main h1{
+    color:orangered;
+ font-size:32px;
+    margin-bottom:20px;
+    text-decoration:underline;
+}
+
+label{
+    display:block;
+    text-align:left;
+margin-top:12px;
+    margin-bottom:6px;
+font-size:21px;
+    color:darkblue;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    height:40px;
+    padding-left:12px;
+    font-size:17px;
+    border:2px solid gray;
+    border-radius:10px;
+    background:white;
+}
+
+textarea{
+    width:100%;
+    height:80px;
+    padding:10px;
+    font-size:17px;
+ border:2px solid gray;
+    border-radius:10px;
+resize:none;
+    background:white;
+}
+
+input[type="file"]{
+    height:40px;
+padding:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.submit{
+    margin-top:22px;
+}
+
+.submit button{
+    width:200px;
+    height:45px;
+    font-size:20px;
+    background-color: gray;
+    color:white;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.submit button:hover{
+    background:darkgreen;
+    transform:scale(1.05);
+}
+
+.reset{
+    margin-top:15px;
+}
+
+.reset input{
+    width:110px;
+    height:40px;
+    font-size:18px;
+    background:crimson;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.reset input:hover{
+    background:darkred;
+    transform:scale(1.05);
+}
+
+.hhhh{
+    margin-top:18px;
+}
+
+.hhhh a{
+    text-decoration:none;
+    color:navy;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.hhhh a:hover{
+    color:red;
+}
+

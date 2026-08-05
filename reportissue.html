@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue</title>
+    <link rel="stylesheet" href="reportissue.css">
+</head>
+<body>
+
+<div class="main">
+
+    <h1>REPORT A NEW ISSUE</h1>
+
+    <form action="feedback.html">
+
+        <label>Complaint Category</label>
+
+        <input type="text" list="cate" placeholder="Select Complaint Category">
+
+        <datalist id="cate">
+            <option value="Potholes">
+            <option value="Garbage Collection">
+            <option value="Water Leakage">
+            <option value="Street Light Problem">
+            <option value="Road Damage">
+            <option value="Drainage Blockage">
+        </datalist>
+
+        <label>Location</label>
+
+        <input type="text" placeholder="Enter Your Area">
+
+        <label>Address</label>
+
+        <textarea placeholder="Enter Complete Address"></textarea>
+
+        <label>Upload Complaint Image</label>
+
+        <input type="file" accept=".jpg,.jpeg,.png">
+
+        <div class="submit">
+            <button type="submit">Submit Complaint</button>
+        </div>
+
+        <div class="reset">
+            <input type="reset" value="Reset">
+        </div>
+
+        <div class="hhhh">
+            <a href="home.html">← Back to Home</a>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

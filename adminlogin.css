@@ -1,0 +1,89 @@
+
+body{
+    margin:0;
+    padding:0;
+    background-image: url('./images/adminnn.jpg'); 
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    height:100vh;
+    width:100%;
+    background-position:center;   
+}
+
+
+
+
+    .login {
+      position: absolute;
+      top: 0; 
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .login-box {
+      position: relative;
+      background:rgba(0, 0, 255, 0.178);
+      backdrop-filter: blur(10px);
+      padding: 10px;
+      border-radius: 15px;
+      text-align: center;
+      color: white;
+      width: 500px;
+      margin-top: 200px;
+    }
+
+    .login-box h1{
+      margin-bottom: 20px;
+      color: lawngreen;
+    }
+
+    .login-box input {
+      width: 50%;
+      padding: 10px;
+      margin: 8px 0;
+      color:brown;
+      font-size: 1em;
+      
+      border-radius: 5px;
+      
+    }
+
+    .login-box button {
+      width: 80%;
+      padding: 10px;
+      margin: 0;
+      border-radius: 5px;
+      background-color: magenta;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border: 2px solid magenta;
+    }
+
+    .login-box button:hover {
+      background-color: magenta;
+    }
+
+    a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .login-box label{
+        color:black;
+        font-weight: bold;
+        font-size: 1em;
+    }
+
+    /* .ffff p{
+        color:aqua;
+        font-weight: bold;
+    }
+    .ffff a{
+        color: orangered;
+    } */
+
+ 

@@ -1,0 +1,61 @@
+body{
+    margin:0;
+    padding:0;
+    background-image:url('./images/track.jpg');
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    height:100vh;
+    width:100%;
+    background-position:center;   
+}
+.track{
+   
+    border-radius:10px;
+    margin:auto;
+    padding:20px;
+    height:550px;
+    width:500px;
+    text-align:center;
+   margin-top: 50px; 
+}
+.track h1{
+    font-size: 2em;
+    color:red;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.track h3{
+    color: navy;
+    font-size: 1.5em;
+    margin-top: 10px;
+}
+label{
+    color:green;
+    font-size: 1.5em;
+}
+input{
+    color:maroon;
+    font-size: 1.5em;
+
+}
+ .track button{
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.status h2{
+    font-size: 1.5em;
+    color:red;
+    text-decoration: underline;
+}
+.status p{
+    color: navy;
+    font-size: 1.5em;
+    margin-top: 10px;
+}
+
